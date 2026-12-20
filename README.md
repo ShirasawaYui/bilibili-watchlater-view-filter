@@ -1,5 +1,6 @@
 # B站稍后再看 · 播放量筛选
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
 在 B 站「稍后再看」列表页按播放量阈值筛选卡片，支持隐藏 / 淡化双模式。数据来自列表接口精确值，判定恒为 `≥`。
 
 > **已完全兼容** [Bilibili-Evolved](https://github.com/the1812/Bilibili-Evolved) 的「稍后再看重定向」功能。两个脚本可同时启用、互不干扰，筛选计数准确无误。
@@ -98,4 +99,4 @@ MutationObserver 检测 DOM 变动 → applyAll()
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
